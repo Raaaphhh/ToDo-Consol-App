@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Faire du sport",
+    "state": false
+  },
+  {
+    "name": "Boire de l'eau",
+    "state": false
+  },
+  {
+    "name": "Ne plus fumer",
+    "state": false
+  },
+  {
+    "name": "Etre gentil",
+    "state": false
+  },
+  {
+    "name": "manger des légumes",
+    "state": false
+  }
+]
